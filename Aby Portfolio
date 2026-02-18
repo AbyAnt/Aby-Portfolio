@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aby Anthony | Data Analyst Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        header {
+            background: #1e293b;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+            color: #94a3b8;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            border-bottom: 2px solid #334155;
+            padding-bottom: 10px;
+        }
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            color: #94a3b8;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Aby Anthony</h1>
+    <p>IT Asset Coordinator | Aspiring Data Analyst</p>
+    <p>Turning operational data into actionable insights</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Computer Science graduate from <strong>Amity University Mumbai</strong> with professional experience at <strong>Wipro</strong>. 
+            I specialize in operational data analysis, reporting, and process optimization. 
+            Passionate about leveraging data to drive efficiency and informed decision-making.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>IT Asset Coordinator — Wipro</h3>
+        <ul>
+            <li>Managed 5,000+ IT assets across procurement, deployment, and retirement lifecycle.</li>
+            <li>Maintained 98% data accuracy in asset tracking systems.</li>
+            <li>Handled ticketing operations ensuring SLA compliance.</li>
+            <li>Generated weekly & monthly utilization and audit reports using Advanced Excel.</li>
+            <li>Analyzed ticket trends to identify recurring issues and improve resolution time.</li>
+            <li>Performed data validation and reconciliation for audit readiness.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Data Analysis Highlights</h2>
+    <div class="card">
+        <ul>
+            <li>Built Excel dashboards for asset utilization tracking.</li>
+            <li>Performed trend analysis on ticket data to reduce recurring issues.</li>
+            <li>Improved reporting transparency through structured data analysis.</li>
+            <li>Conducted data cleaning to ensure 98% system accuracy.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Advanced Excel (Pivot Tables, XLOOKUP, Reporting, Dashboards)</li>
+            <li>Data Cleaning & Validation</li>
+            <li>Trend Analysis & Reporting</li>
+            <li>IT Asset Lifecycle Management</li>
+            <li>Ticketing & SLA Monitoring</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <p>BTech in Computer Science & Engineering — Amity University Mumbai</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Aby Anthony | Data Analyst Portfolio</p>
+</footer>
+
+</body>
+</html>
